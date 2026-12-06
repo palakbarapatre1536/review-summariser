@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review Summariser</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside>
+  <div class="brand"><span class="logo">✦</span><div><b>Review Summariser</b><small>Human-approved AI replies</small></div></div>
+  <nav id="nav"></nav>
+  <div class="side-foot">
+    <label>Engine</label>
+    <div class="seg" id="mode"><button data-mode="demo">Demo</button><button data-mode="ai">Gemini AI</button></div>
+    <small id="modeNote"></small>
+    <button class="btn ghost wide" id="themeBtn">◐ Light / Dark</button>
+  </div>
+</aside>
+<main><div id="view"></div></main>
+<div id="busy" hidden><div class="spin"></div><div><b id="busyText"></b><div class="bar"><i id="busyBar"></i></div></div><button class="btn ghost" id="cancel">Stop</button></div>
+<div id="toast"></div>
+<dialog id="modal"></dialog>
+<input type="file" id="file" accept=".csv" hidden>
+<script src="app.js"></script>
+</body>
+</html>
