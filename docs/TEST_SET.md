@@ -44,9 +44,9 @@ In the app, switch to **Gemini AI**, open **Prompt lab**, and run v1, v2 and v3 
 
 | Prompt | Model | Reviews | Sentiment accuracy | Theme precision | Theme recall | Theme F1 | Fully correct |
 |---|---|---|---|---|---|---|---|
-| v1 Baseline | | | | | | | |
-| v2 Structured | | | | | | | |
-| v3 Few-shot + guardrails | | | | | | | |
+| v1 Baseline | gemini-3.5-flash-lite | 20 | 100% | 86% | 95% | 90% | 70% |
+| v2 Structured | not run: Gemini returned HTTP 503 (high demand) | | | | | | |
+| v3 Few-shot + guardrails | not run: Gemini returned HTTP 503 (high demand) | | | | | | |
 
 ### Gemini mistakes worth recording
 
