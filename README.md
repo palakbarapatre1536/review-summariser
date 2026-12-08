@@ -1,5 +1,14 @@
 # Review Summariser
 
+## Project documents
+- [Write-up: problem, approach, what failed, how it was measured](docs/WRITEUP.md)
+- [Test set and recorded right and wrong answers](docs/TEST_SET.md)
+- [Responsible use](docs/RESPONSIBLE_USE.md)
+- [2-minute demo video](PASTE-YOUR-VIDEO-LINK-HERE)
+
+![Dashboard](docs/dashboard.png)
+
+
 A tool that groups 100 hotel and restaurant reviews into themes and drafts polite replies for human approval.
 It demonstrates **prompt design, evaluation and human-in-the-loop**.
 
